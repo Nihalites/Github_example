@@ -63,6 +63,11 @@ export default function Dashboard() {
           <div className="section-tag">🛡️ Protected Page</div>
           <h1>
             Welcome, <span className="text-gradient">{user?.name}</span>!
+            {dashData?.role && (
+              <span className="note-badge" style={{ marginLeft: '16px', verticalAlign: 'middle', fontSize: '1rem', padding: '6px 14px' }}>
+                🧑‍🏫 {dashData.role}
+              </span>
+            )}
           </h1>
           <p style={{ marginTop: 'var(--space-sm)' }}>
             You are viewing a protected route. This data was returned by{' '}

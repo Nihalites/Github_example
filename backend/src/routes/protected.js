@@ -20,6 +20,7 @@ router.get('/', verifyToken, (req, res) => {
     data: {
       userId: id,
       email,
+      role: 'Teacher',
       dashboardStats: {
         lessonsCreated: 12,
         studentsEnrolled: 48,

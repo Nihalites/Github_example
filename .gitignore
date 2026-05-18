@@ -1,0 +1,41 @@
+# ─── Root .gitignore ─────────────────────────────────────────────────────────
+# Covers both frontend and backend in this monorepo
+
+# ─── Dependencies ────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Build outputs ───────────────────────────────────────────────────────────
+dist/
+build/
+out/
+
+# ─── Environment files ───────────────────────────────────────────────────────
+# .env files contain secrets — never commit them!
+.env
+.env.local
+.env.*.local
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── OS & Editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ─── Vite ────────────────────────────────────────────────────────────────────
+frontend/.vite/
+
+# ─── Coverage ────────────────────────────────────────────────────────────────
+coverage/

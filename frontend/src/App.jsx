@@ -5,6 +5,7 @@
 
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
 
 import Home          from './pages/Home';
@@ -34,6 +35,9 @@ export default function App() {
         {/* ─── Catch-all: redirect unknown routes to home ─── */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+
+      {/* Footer is always visible at the bottom */}
+      <Footer />
     </BrowserRouter>
   );
 }
